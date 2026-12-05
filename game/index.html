@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stellar Frontier — Space Exploration Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>STELLAR FRONTIER</h1>
+      <p class="sub">A complete space exploration game &middot; fly, scan, mine, come home rich</p>
+    </header>
+    <div class="stage">
+      <canvas id="game" width="1280" height="480" aria-label="Stellar Frontier game canvas"></canvas>
+      <div id="banner" class="banner hidden"></div>
+    </div>
+    <section class="help">
+      <div><strong>Fly</strong> WASD / Arrow keys &middot; thrust &middot; <strong>Space</strong> brake</div>
+      <div><strong>Mouse</strong> click anywhere to set a waypoint &middot; click a planet to scan it</div>
+      <div><strong>E</strong> mine when docked &middot; <strong>R</strong> restart &middot; <strong>Goal</strong> visit all 5 planets, collect 60+ ore, return to Helios Station</div>
+      <div class="status">Status: <span id="status">Ready — press any key or click Start</span>
+        <button id="startBtn" type="button">Start</button>
+        <button id="restartBtn" type="button">Restart</button>
+      </div>
+    </section>
+    <footer>Stellar Frontier — an original game. No network requests, no external assets. All art is drawn in code.</footer>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
